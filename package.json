@@ -1,0 +1,17 @@
+{
+  "name": "yogesh-dance-academy",
+  "version": "1.0.0",
+  "description": "This is website for the dance academy",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Yogesh",
+  "license": "ISC",
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "express": "^5.1.0",
+    "mongoose": "^9.0.0",
+    "pug": "^3.0.3"
+  }
+}
